@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Dhrubajyoti Chakraborty
 
-🚀 **Full Stack Web Developer | Laravel | CodeIgniter | PHP | APIs | eCommerce**
+🚀 **Full Stack Web Developer | Laravel | CodeIgniter | PHP | APIs**
 
 ---
 
 ## 🌟 About Me
 
-* 💻 4+ years of experience in Web Development  
+* 💻 5+ years of experience in Web & software Development  
 * 🔧 Strong in Laravel, CodeIgniter & Core PHP  
 * 🌐 Build scalable web applications, APIs & admin panels  
 * 🛠️ Experienced in debugging, optimization & feature development  
@@ -80,14 +80,14 @@
 ## 🚀 Featured Projects
 
 ### 🔥 Full Projects
-* reportsv2.cleng.co.uk  
+* reportsv2.cleng.co.uk  (Recently worked on report generation project with dashboard & prespective maintenance)
 * admin.kpiglienservices.com (Mass Email & SMS System)  
 * tiermogul.com (Flight API - Amadeus Integration)  
 * californiameetings.com  
 * appcms.ashtonmanufacturing.com.au  
 
 ### 📱 APIs & Systems
-* Magictable API  
+* Magictable API (Razorpay Subscription Integration)
 * Pursue API  
 * Mahlat API  
 * Ashton API  
